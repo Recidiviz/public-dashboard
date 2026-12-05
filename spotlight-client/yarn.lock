@@ -8637,10 +8637,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"d3-force-limit@npm:~1.1.8":
-  version: 1.1.8
-  resolution: "d3-force-limit@npm:1.1.8"
-  checksum: 10c0/a13771e35c4efda96aa4dcc54c7c437df783cbdbad37a2ec0ecd70e9914a9b29caec8a6591564f8311646327baa1fcdfa6b0e9ffea8f284104b5a48407203a60
+"d3-force-limit@npm:~1.2.2":
+  version: 1.2.2
+  resolution: "d3-force-limit@npm:1.2.2"
+  checksum: 10c0/9195f5c6e53d2a942f93164bd05c3b9505f6e63515cf32195855b80baf612c25448646b2a89bd0269568c87cb2aca75be2baa7121d611926cb5fc4525a0d23b0
   languageName: node
   linkType: hard
 
@@ -17687,7 +17687,7 @@ __metadata:
     d3-color: "npm:^2.0.0"
     d3-dsv: "npm:^2.0.0"
     d3-force: "npm:^2.1.1"
-    d3-force-limit: "npm:~1.1.8"
+    d3-force-limit: "npm:~1.2.2"
     d3-format: "npm:^2.0.0"
     d3-geo: "npm:^2.0.2"
     d3-interpolate: "npm:^2.0.1"
